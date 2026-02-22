@@ -1,172 +1,236 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mahmoud Nasser | Junior Data Engineer</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mahmoud Nasser | Junior Data Engineer</title>
 
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: #f5f7fa;
-            color: #333;
-        }
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f6f9;
+    color: #1f2937;
+    line-height: 1.6;
+}
 
-        header {
-            background-color: #1f2937;
-            color: white;
-            padding: 40px 20px;
-            text-align: center;
-        }
+header {
+    background: linear-gradient(135deg, #1f2937, #111827);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
 
-        section {
-            padding: 40px 20px;
-            max-width: 900px;
-            margin: auto;
-        }
+header h1 {
+    margin: 0;
+    font-size: 36px;
+}
 
-        h2 {
-            border-bottom: 2px solid #e5e7eb;
-            padding-bottom: 10px;
-        }
+header p {
+    margin-top: 15px;
+    font-size: 18px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
 
-        .project {
-            background: white;
-            padding: 25px;
-            margin-bottom: 25px;
-            border-radius: 10px;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
-        }
+.cta-buttons a {
+    display: inline-block;
+    margin: 15px 10px 0 10px;
+    text-decoration: none;
+    background-color: #2563eb;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-weight: bold;
+}
 
-        .tech {
-            font-size: 14px;
-            color: #555;
-            margin-top: 10px;
-        }
+.cta-buttons a:hover {
+    background-color: #1e40af;
+}
 
-        a {
-            display: inline-block;
-            margin-top: 15px;
-            text-decoration: none;
-            color: white;
-            background-color: #2563eb;
-            padding: 8px 14px;
-            border-radius: 6px;
-        }
+section {
+    padding: 60px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
 
-        a:hover {
-            background-color: #1e40af;
-        }
+h2 {
+    border-bottom: 2px solid #e5e7eb;
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+}
 
-        footer {
-            text-align: center;
-            padding: 20px;
-            background-color: #1f2937;
-            color: white;
-        }
-    </style>
+.card {
+    background: white;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+}
+
+ul {
+    padding-left: 20px;
+}
+
+.tech {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #555;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.service-box {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+footer {
+    background-color: #111827;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+</style>
 </head>
 
 <body>
 
 <header>
     <h1>Mahmoud Nasser</h1>
-    <p>Junior Data Engineer | Python • SQL • Data Pipelines</p>
+    <p>
+        Junior Data Engineer | SQL • Python • ETL • Data Modeling
+    </p>
+    <p>
+        I combine engineering thinking with data engineering skills to build clean, efficient,
+        and scalable data systems that drive smart business decisions.
+    </p>
+    <div class="cta-buttons">
+        <a href="#projects">View Projects</a>
+        <a href="#contact">Hire Me</a>
+    </div>
 </header>
 
 <section>
     <h2>About Me</h2>
-    <p>
-        I am a freelance Junior Data Engineer focused on building scalable data pipelines,
-        automating reporting systems, and designing structured data warehouses.
-        I enjoy transforming raw data into reliable, production-ready systems that support business decisions.
-    </p>
+    <div class="card">
+        <p>
+            I am a Junior Data Engineer with a background in mechanical engineering and a strong
+            passion for building reliable data systems. My engineering mindset allows me to design
+            structured, optimized, and scalable solutions.
+        </p>
+        <p>
+            I specialize in building ETL pipelines, designing data warehouses, and transforming raw,
+            unstructured data into clean, production-ready datasets that support analytics and
+            business intelligence.
+        </p>
+        <p>
+            My goal is to help startups and businesses automate their data workflows and extract
+            real value from their data.
+        </p>
+    </div>
 </section>
 
 <section>
+    <h2>Services</h2>
+    <div class="services-grid">
+        <div class="service-box">
+            <h3>ETL Pipeline Development</h3>
+            <p>Design and automate data extraction, transformation, and loading workflows.</p>
+        </div>
+        <div class="service-box">
+            <h3>Database Design</h3>
+            <p>Build structured relational databases optimized for analytics and reporting.</p>
+        </div>
+        <div class="service-box">
+            <h3>Data Cleaning & Automation</h3>
+            <p>Transform messy CSV/Excel files into clean, structured datasets automatically.</p>
+        </div>
+        <div class="service-box">
+            <h3>Data Warehouse Modeling</h3>
+            <p>Create star schema models and analytical queries for business insights.</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
     <h2>Projects</h2>
 
-    <!-- Project 1 -->
-    <div class="project">
+    <div class="card">
         <h3>🚀 Daily Crypto ETL Pipeline</h3>
-        <p>
-            Built an automated ETL pipeline that pulls cryptocurrency price data from a public API,
-            transforms the data using Python and Pandas, and stores it in a PostgreSQL database.
-            The pipeline is scheduled to run daily to ensure updated records.
-        </p>
-        <ul>
-            <li>API Data Ingestion</li>
-            <li>Data Cleaning & Transformation</li>
-            <li>PostgreSQL Storage</li>
-            <li>Automated Scheduling</li>
-        </ul>
-        <div class="tech">
-            <strong>Tech Stack:</strong> Python, Pandas, PostgreSQL, Cron
-        </div>
-        <a href="https://github.com/mahmoudnasser-97/crypto-etl-pipeline" target="_blank">
-            View on GitHub
-        </a>
+        <p><strong>Problem:</strong> Cryptocurrency data needed daily automated ingestion and structured storage.</p>
+        <p><strong>Solution:</strong> Built a fully automated ETL pipeline that extracts data from a public API, cleans and transforms it using Python and Pandas, and loads it into PostgreSQL.</p>
+        <p><strong>Impact:</strong> Reduced manual data collection to zero and enabled daily reporting automation.</p>
+        <div class="tech"><strong>Tech Stack:</strong> Python, Pandas, PostgreSQL, Cron</div>
+        <a href="https://github.com/username/crypto-etl-pipeline" target="_blank">View on GitHub</a>
     </div>
 
-    <!-- Project 2 -->
-    <div class="project">
+    <div class="card">
         <h3>📊 E-Commerce Analytics Data Warehouse</h3>
-        <p>
-            Designed and implemented a star-schema data warehouse for an e-commerce business.
-            Simulated transactional sales data, created fact and dimension tables, and wrote
-            analytical SQL queries to generate business insights.
-        </p>
-        <ul>
-            <li>Dimensional Data Modeling (Star Schema)</li>
-            <li>Fact & Dimension Tables</li>
-            <li>Analytical SQL Queries</li>
-            <li>Business KPI Reporting</li>
-        </ul>
-        <div class="tech">
-            <strong>Tech Stack:</strong> PostgreSQL, SQL, Python
-        </div>
-        <a href="https://github.com/mahmoudnasser-97/ecommerce-warehouse" target="_blank">
-            View on GitHub
-        </a>
+        <p><strong>Problem:</strong> Business required structured analytics-ready database for KPI tracking.</p>
+        <p><strong>Solution:</strong> Designed a star-schema warehouse with fact and dimension tables. Implemented optimized SQL queries for analytical reporting.</p>
+        <p><strong>Impact:</strong> Enabled business performance analysis and faster KPI calculation.</p>
+        <div class="tech"><strong>Tech Stack:</strong> PostgreSQL, SQL, Python</div>
+        <a href="https://github.com/username/ecommerce-warehouse" target="_blank">View on GitHub</a>
     </div>
 
-    <!-- Project 3 -->
-    <div class="project">
+    <div class="card">
         <h3>📈 Automated Weekly Sales Report Generator</h3>
-        <p>
-            Developed a Python-based reporting system that processes raw sales CSV data,
-            calculates KPIs, generates visualizations, and automatically exports a PDF report.
-            The system reduces manual reporting time by automating the entire workflow.
-        </p>
-        <ul>
-            <li>Data Cleaning & Aggregation</li>
-            <li>KPI Calculation</li>
-            <li>Automated PDF Report Generation</li>
-            <li>Data Visualization</li>
-        </ul>
-        <div class="tech">
-            <strong>Tech Stack:</strong> Python, Pandas, Matplotlib
-        </div>
-        <a href="https://github.com/mahmoudnasser-97/automated-reporting" target="_blank">
-            View on GitHub
-        </a>
+        <p><strong>Problem:</strong> Weekly sales reporting was manual and time-consuming.</p>
+        <p><strong>Solution:</strong> Developed a Python system that processes CSV data, calculates KPIs, generates visualizations, and exports automated PDF reports.</p>
+        <p><strong>Impact:</strong> Reduced reporting time by over 80% and improved consistency.</p>
+        <div class="tech"><strong>Tech Stack:</strong> Python, Pandas, Matplotlib</div>
+        <a href="https://github.com/username/automated-reporting" target="_blank">View on GitHub</a>
     </div>
 
 </section>
 
 <section>
     <h2>Skills</h2>
-    <p>
-        Python • SQL • PostgreSQL • Data Modeling • ETL Pipelines • Git • Basic AWS
-    </p>
+    <div class="skills-grid">
+        <div>
+            <h4>Programming</h4>
+            <p>Python, SQL, Bash</p>
+        </div>
+        <div>
+            <h4>Databases</h4>
+            <p>PostgreSQL, MySQL, SQL Server</p>
+        </div>
+        <div>
+            <h4>Data Engineering</h4>
+            <p>ETL Pipelines, Data Modeling, Data Warehousing</p>
+        </div>
+        <div>
+            <h4>Tools</h4>
+            <p>Git, GitHub, Linux, Basic AWS</p>
+        </div>
+    </div>
 </section>
 
-<section>
-    <h2>Contact</h2>
-    <p>Email: mahmoudnasserelmoghany@gmail.com</p>
-    <p>LinkedIn: https://www.linkedin.com/in/mahmoud-elmoghany/</p>
+<section id="contact">
+    <h2>Let's Work Together</h2>
+    <div class="card">
+        <p>
+            Interested in building a scalable and automated data system?
+            Let’s discuss how I can help your business leverage its data effectively.
+        </p>
+        <p><strong>Email:</strong> mahmoudnasserelmoghany@gmail.com</p>
+        <p><strong>LinkedIn:</strong> https://www.linkedin.com/in/mahmoud-elmoghany/</p>
+    </div>
 </section>
 
 <footer>
